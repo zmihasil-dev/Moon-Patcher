@@ -1,0 +1,9 @@
+build/
+keys/
+*.apk
+*.idsig
+*.jks
+*.p12
+*.pass
+*.keystore
+*.mp4
